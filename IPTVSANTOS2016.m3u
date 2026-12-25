@@ -18,9 +18,6 @@
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhq9neMeS5wIUTyJHMMDL88fXdr3-HPuc5ou2ElJNIyxhI6uhVKDgnqzVFQXJu6J1jENwrIXBRClmpmdaGm1G1ZJrjALuRKXm-qtL2Ti3lHz1cBAZbv56_Czn7P3kIkE0jRuD237-iH5Nlmf3yjvCvAB1vJNg1HjPCyoB8TsF2HavI4gLw2GAyRAR9QzVk/w200-h100/CINE%20CAT%C3%81STROFE.webp" group-title="(TV) CANAIS DE FILMES", CINE CATÁSTROFE
 https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuzFIG9AnbTiIIbq7QR7VJ99fLTSV-ME3jIDkTJ_HBDoSjkR2dosfG4L75iX5uwdRKHPtPgKQI4-24PDQQyEsxW00CQ0WPyqWbx5Rzzo3WbZd__S1yk-qe0EH50qEeFqODjanb46NtbU0SB8KPuv6t35_ohjxQO7goC2uP67ZUa3cT_lcHM5ROB_bAaak/s200/BS-TV%20ONLINE.webp" group-title="(TV) CANAIS DE FILMES", BS-TV ONLINE
-https://video05.logicahost.com.br/gbsstudio/gbsstudio/main_stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhczv3j0W-PqEefPNYdTmhgfiJ_V947k6ogZvGKcshkQxA_pWYzVRzBFPh5hsB5Be1INL1pbEm_r6hNX1jT0fnJZF3SLvBPCia_-en1spz4oj_APQEQTjVvMJPT5XctdMy5duJW8qaZNYMvNB8HxhLGEWRWDoz3WEpdD6j82X0rIXFdbFMqoiPkhClymKI/s200/XTREME%20TV.webp" group-title="(TV) CANAIS DE FILMES", XTREME TV
 https://video11.logicahost.com.br/xtremetv/xtremetv/main_stream.m3u8
 
@@ -57,17 +54,14 @@ https://srt01.logicahost.com.br/kc_tvaracati/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGvDf7LvBZye8Qj4ZT5PjB8605MfO-B6WwbWA-emcTnnUcPNxJBRJcO1RH38AyZ6EgAzef3ZyKcvaeXZ1573Ulxr4NPMmzAHhgTRMjUE3TOSi5I6AT-V6I8HWRmZh1jO8uuR_krxdGoMoAjwQWke5bNJ57tpL41_o84TFe_o9coyyBjTxxqSwLGYOLDIQ/w200-h100/TV%20ALIAN%C3%87A.webp" group-title="(TV) CANAIS DE FILMES", TV ALIANÇA
 https://video08.logicahost.com.br/alianca/alianca/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipUoB3NgjpcOgunkSik3x4teoWpU__fip0OcyVKOLn3nd1OS8zzkVLkLL3YF57ObcHK10wSL43arPt9eJbwB9x0uqjyxNawQJ1y76VzgVN0MkknlKejN6cvSp5Gn2rJrHTZKVO8J5fFia2K5S23epq9sZyRh_PO6x__rhWBi7kfpZc4l4LsxP2rAhs9UM/s200/REDE%20NGT.webp" group-title="(TV) CANAIS DE FILMES", REDE NGT
-https://isaocorp.cloudecast.com/ngt/tracks-v1a1/mono.ts.m3u8
-
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo4ipX7qMyoS8EepGUzerZBZ9m5jAN6DO76q95wwup7Lx7eu7nqwRA5hKEr9B0_ngUIjA6C0Kd2KseZZk7xsmH2B4T2DOZuI8ItECkyuXxsrAwW3l5upENyjfx3Mzk5JuqL8k26uRXRxFQOal47OYiAlYu4PhOMEf_Gt3ILQmlLhBFEJYTyl3Fgam8OL8/w200-h100/TVNA%20FILMES.webp" group-title="(TV) CANAIS DE FILMES", TVNA FILMES
 https://stmv6.voxtvhd.com.br/tvnafilmes/tvnafilmes/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="IMAGEM⚫" group-title="(TV) CANAIS DE FILMES", NOME⚫
-LINK⚫
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBvXdfHu1k6YPy4y2l-VQ06e2Y4Sv-YlXv7Jllj7bmifJ9TyNNRTI-Mz1VfwmudyeDqL41i5FmWd5Ym7Y1AZsgDu0xoHU76_tfBcB8vdYd1GCNe6FkBT1AFHrcY4Zh7PxbyHWwfmpxWLZe3R-qEe5l1eOnByPnuKTz-D82bk99cMWcAlYt19rzDCpMHRM/w200-h100/MBC%20BRASIL.webp" group-title="(TV) CANAIS DE FILMES", MBC BRASIL TV
+https://cdn.mbcbrasil.tv.br/mbc_web/main_stream.m3u8?session=d609158e-f27a-4cfe-8fcd-2519bc5f481d
 
-#EXTINF:-1 tvg-logo="IMAGEM⚫" group-title="(TV) CANAIS DE FILMES", NOME⚫
-LINK⚫
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpaPV7oyOaHFKyCZ3VZwHNGilY1_isqO9sfsa_dyK3IUK5fXOtSm-YG_6esfe3eQMQwyxdHRAOMQdxNezNlyoRJQ1mIT8udT7q9cofXW93fR6FI7_Lq7AxfG8eiUOlt36mdX3T1ftkAJQHldu12lvJ4NV2l_CMVvGkQb3hNgkKDsSCxUzVCQl2DsFMnl4/w200-h100/REDE%20UTV%20BRASIL.webp" group-title="(TV) CANAIS DE FILMES", REDE UTV BRASIL
+https://utvsite.acessaradios.com.br/utvsite/_definst_/utvsite.stream/chunklist_w538835060.m3u8
 
 #EXTINF:-1 tvg-logo="IMAGEM⚫" group-title="(TV) CANAIS DE FILMES", NOME⚫
 LINK⚫
